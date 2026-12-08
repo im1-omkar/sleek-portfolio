@@ -26,7 +26,7 @@ const Projects = () => {
           </div>
 
           <CardHeader className="pb-4">
-            <CardTitle className="text-xl font-semibold">Finding Leads</CardTitle>
+            <CardTitle className="text-xl font-semibold">LeadSpace</CardTitle>
             <CardDescription className="text-sm leading-relaxed mt-2 text-muted-foreground">
               AI-powered lead discovery platform that finds ideal customers across the web, built with LangGraph, Browserbase, Next.js, SSE, WebSockets, Redis, and Docker.
             </CardDescription>
@@ -176,7 +176,7 @@ const Projects = () => {
 
           <CardContent className="flex-grow flex flex-col gap-5">
             <div className="flex flex-wrap gap-2">
-              <Badge className="bg-muted text-xs" variant="secondary">Supebase S3</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">Supabase S3</Badge>
               <Badge className="bg-muted text-xs" variant="secondary">P2P File Transfer</Badge>
               <Badge className="bg-muted text-xs" variant="secondary">Postgres</Badge>
               <Badge className="bg-muted text-xs" variant="secondary">WS</Badge>

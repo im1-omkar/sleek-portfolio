@@ -10,6 +10,66 @@ const Projects = () => {
       <h2 className="text-3xl font-bold tracking-tight text-foreground flex justify-center">Proof of Work :)</h2>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {/* rook card */}
+        <Card className="flex flex-col overflow-hidden bg-background border-border/50 shadow-sm transition-all hover:shadow-md hover:border-primary/30 group">
+          <div className="aspect-video relative overflow-hidden border-b border-border/50 rounded-t-xl">
+            <video
+              className="w-full h-full object-cover"
+              src="/videos/rook.mp4"
+              poster="/rook.png"
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+            />
+          </div>
+
+          <CardHeader className="pb-4">
+            <div className="flex items-center justify-between gap-3">
+              <CardTitle className="text-xl font-semibold">Rook</CardTitle>
+              <Badge className="h-5 border-emerald-500/30 bg-emerald-500/10 px-2 text-[10px] font-medium text-emerald-400" variant="outline">
+                Currently building
+              </Badge>
+            </div>
+            <CardDescription className="text-sm leading-relaxed mt-2 text-muted-foreground">
+              A sandboxed terminal AI coding agent with AST repo maps, native LSP diagnostics, and deterministic lifecycle hooks.
+            </CardDescription>
+          </CardHeader>
+
+          <CardContent className="flex-grow flex flex-col gap-5">
+            <div className="flex flex-wrap gap-2">
+              <Badge className="bg-muted text-xs" variant="secondary">TypeScript</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">Tree-sitter AST</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">Native LSP</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">OS Sandboxing</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">Sub-Agents</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">Background PTY</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">Lifecycle Hooks</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">Persistent Memory</Badge>
+            </div>
+
+            <div className="space-y-2 mt-auto">
+              <p className="text-[11px] font-bold uppercase tracking-widest text-muted-foreground">Highlights</p>
+              <ul className="text-sm text-foreground/80 list-disc list-inside space-y-1.5">
+                <li>Tree-sitter AST maps &amp; native LSP diagnostics</li>
+                <li>OS-sandboxed shell, background PTYs &amp; hooks</li>
+                <li>Isolated sub-agents &amp; cross-session memory</li>
+              </ul>
+            </div>
+          </CardContent>
+
+          <CardFooter className="pt-4 border-t border-border/50 bg-muted/10">
+            <div className="flex items-center gap-2">
+              <Button asChild variant="outline" size="sm" className="h-8 rounded-md border-border/70">
+                <a href="https://github.com/im1-omkar/rook" target="_blank" rel="noreferrer">
+                  <FaGithub className="w-4 h-4 mr-2" />
+                  Source
+                </a>
+              </Button>
+            </div>
+          </CardFooter>
+        </Card>
         {/* finding leads card */}
         <Card className="flex flex-col overflow-hidden bg-background border-border/50 shadow-sm transition-all hover:shadow-md hover:border-primary/30 group">
           <div className="aspect-video relative overflow-hidden border-b border-border/50 rounded-t-xl">
@@ -289,68 +349,6 @@ const Projects = () => {
           </CardFooter>
         </Card>
 
-        {/*memeEditor card */}
-        <Card className="flex flex-col overflow-hidden bg-background border-border/50 shadow-sm transition-all hover:shadow-md hover:border-primary/30 group">
-          <div className="aspect-video relative overflow-hidden border-b border-border/50 rounded-t-xl">
-            <video
-              className="w-full h-full object-cover"
-              src="/videos/memeEditor.webm"
-              poster="/meme-editor.png"
-              autoPlay
-              loop
-              muted
-              playsInline
-              preload="metadata"
-            />
-          </div>
-
-          <CardHeader className="pb-4">
-            <CardTitle className="text-xl font-semibold">Meme-Editor</CardTitle>
-            <CardDescription className="text-sm leading-relaxed mt-2 text-muted-foreground">
-              A full-stack meme generator using React, Vite, Express, and the HTML5 Canvas API.
-            </CardDescription>
-          </CardHeader>
-
-          <CardContent className="flex-grow flex flex-col gap-5">
-            <div className="flex flex-wrap gap-2">
-              <Badge className="bg-muted text-xs" variant="secondary">Vite</Badge>
-              <Badge className="bg-muted text-xs" variant="secondary">React</Badge>
-              <Badge className="bg-muted text-xs" variant="secondary">Express</Badge>
-              <Badge className="bg-muted text-xs" variant="secondary">Zustand</Badge>
-              <Badge className="bg-muted text-xs" variant="secondary">TailwindCSS</Badge>
-              <Badge className="bg-muted text-xs" variant="secondary">HTML5 Canvas</Badge>
-            </div>
-
-            <div className="space-y-2 mt-auto">
-              <p className="text-[11px] font-bold uppercase tracking-widest text-muted-foreground">Highlights</p>
-              <ul className="text-sm text-foreground/80 list-disc list-inside space-y-1.5">
-                <li>Intractive Drag & Drop</li>
-                <li>Client Side Image Generation</li>
-                <li>Download files locally</li>
-              </ul>
-            </div>
-          </CardContent>
-
-          <CardFooter className="pt-4 border-t border-border/50 bg-muted/10">
-            <div className="flex items-center gap-2">
-
-              {/* Source */}
-              <Button
-                asChild
-                variant="outline"
-                size="sm"
-                className="h-8 rounded-md border-border/70"
-              >
-                <a href="https://github.com/im1-omkar/memeEditor" target="_blank" rel="noreferrer">
-                  <FaGithub className="w-4 h-4 mr-2" />
-                  Source
-                </a>
-              </Button>
-
-
-            </div>
-          </CardFooter>
-        </Card>
         {/**focusLayer */}
         <Card className="flex flex-col overflow-hidden bg-background border-border/50 shadow-sm transition-all hover:shadow-md hover:border-primary/30 group">
           <div className="aspect-video relative overflow-hidden border-b border-border/50 rounded-t-xl">
@@ -406,6 +404,71 @@ const Projects = () => {
                 className="h-8 rounded-md border-border/70"
               >
                 <a href="https://github.com/im1-omkar/focus-layer" target="_blank" rel="noreferrer">
+                  <FaGithub className="w-4 h-4 mr-2" />
+                  Source
+                </a>
+              </Button>
+
+
+            </div>
+          </CardFooter>
+        </Card>
+
+
+
+        {/*memeEditor card */}
+        <Card className="flex flex-col overflow-hidden bg-background border-border/50 shadow-sm transition-all hover:shadow-md hover:border-primary/30 group">
+          <div className="aspect-video relative overflow-hidden border-b border-border/50 rounded-t-xl">
+            <video
+              className="w-full h-full object-cover"
+              src="/videos/memeEditor.webm"
+              poster="/meme-editor.png"
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+            />
+          </div>
+
+          <CardHeader className="pb-4">
+            <CardTitle className="text-xl font-semibold">Meme-Editor</CardTitle>
+            <CardDescription className="text-sm leading-relaxed mt-2 text-muted-foreground">
+              A full-stack meme generator using React, Vite, Express, and the HTML5 Canvas API.
+            </CardDescription>
+          </CardHeader>
+
+          <CardContent className="flex-grow flex flex-col gap-5">
+            <div className="flex flex-wrap gap-2">
+              <Badge className="bg-muted text-xs" variant="secondary">Vite</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">React</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">Express</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">Zustand</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">TailwindCSS</Badge>
+              <Badge className="bg-muted text-xs" variant="secondary">HTML5 Canvas</Badge>
+            </div>
+
+            <div className="space-y-2 mt-auto">
+              <p className="text-[11px] font-bold uppercase tracking-widest text-muted-foreground">Highlights</p>
+              <ul className="text-sm text-foreground/80 list-disc list-inside space-y-1.5">
+                <li>Intractive Drag & Drop</li>
+                <li>Client Side Image Generation</li>
+                <li>Download files locally</li>
+              </ul>
+            </div>
+          </CardContent>
+
+          <CardFooter className="pt-4 border-t border-border/50 bg-muted/10">
+            <div className="flex items-center gap-2">
+
+              {/* Source */}
+              <Button
+                asChild
+                variant="outline"
+                size="sm"
+                className="h-8 rounded-md border-border/70"
+              >
+                <a href="https://github.com/im1-omkar/memeEditor" target="_blank" rel="noreferrer">
                   <FaGithub className="w-4 h-4 mr-2" />
                   Source
                 </a>
